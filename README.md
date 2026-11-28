@@ -13,6 +13,7 @@ I like building real things: drones that hunt rogue Wi-Fi access points, product
 | Project | What it is | Stack |
 |---|---|---|
 | [**Autonomous AP Hunter**](https://github.com/jallouly/autonomous-ap-hunter) | Simulated drone that sweeps a 3D volume and maps rogue Wi-Fi access points from RSSI telemetry | Python · C++ · PX4/Gazebo · MAVSDK · SciPy · pytest |
+| [**Jarvis**](https://github.com/jallouly/jarvis) | Voice AI agent that runs coding jobs, drives my screen and browser, and learns skills, contained by a bubblewrap sandbox, command brakes and click-to-approve; self-audited | Python · Electron · bubblewrap · Claude Code · MCP |
 | [**Scaniny**](https://github.com/jallouly/scaniny) | Multi-tenant QR ordering SaaS for restaurants that I built, deployed and run solo on a self-managed VPS | Next.js · TypeScript · Prisma · Docker · Caddy |
 | [**Dates ERP**](https://github.com/jallouly/dates-erp) | Full operations system for a real dates-processing company: FEFO batch traceability, approval workflows, 8 role tiers (client project, published with permission) | Next.js · TypeScript · Prisma · Zod |
 | [**7" long-range FPV drone**](https://github.com/jallouly/fpv-7inch-build) | Built from scratch: ELRS radio link, Betaflight firmware, DJI O4 video, my own 6S Li-ion pack | Betaflight · ExpressLRS · soldering |
