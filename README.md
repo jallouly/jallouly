@@ -15,7 +15,7 @@ I like building real things: drones that hunt rogue Wi-Fi access points, product
 | [**Autonomous AP Hunter**](https://github.com/jallouly/autonomous-ap-hunter) | Simulated drone that sweeps a 3D volume and maps rogue Wi-Fi access points from RSSI telemetry | Python · C++ · PX4/Gazebo · MAVSDK · SciPy · pytest |
 | **Scaniny** | Multi-tenant QR ordering SaaS for restaurants that I built, deployed and run solo on a self-managed VPS | Next.js · TypeScript · Prisma · Docker · Caddy |
 | **Operations ERP** | Full operations system for a dates-processing company: FEFO batch traceability, approval workflows, 8 role tiers (client project, private) | Next.js · TypeScript · Prisma · Zod |
-| **7" long-range FPV drone** | Built from scratch: ELRS radio link, Betaflight firmware, DJI O4 video, my own 6S Li-ion pack | Betaflight · ExpressLRS · soldering |
+| [**7" long-range FPV drone**](https://github.com/jallouly/fpv-7inch-build) | Built from scratch: ELRS radio link, Betaflight firmware, DJI O4 video, my own 6S Li-ion pack | Betaflight · ExpressLRS · soldering |
 | **Smart Litter AI** | Computer-vision system that detects littering and issues penalties through a dashboard | Python · YOLOv8 · Streamlit |
 
 #### 🛠️ Tools
